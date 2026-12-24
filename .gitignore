@@ -1,0 +1,23 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor & IDE folders
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local environment & secret files (never commit!)
+.env
+.env.*
+*.pem
+*.key
+secrets.*
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+tmp/
+temp/
